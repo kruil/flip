@@ -1,0 +1,77 @@
+.vocab-toc {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 6px;
+   margin: 1rem 0 2rem;
+}
+
+.book-article a.vocab-tag {
+   display: inline-block;
+   padding: 6px 14px;
+   border-radius: 999px;
+   background: #1E9AF1;
+   color: #fff;
+   font-size: 15px;
+   font-weight: 500;
+   text-decoration: none;
+}
+
+.book-article a.vocab-tag:hover {
+   background: #1578c4;
+   color: #fff;
+}
+
+.vocab-cta {
+   margin: 2rem 0;
+   padding: 1.25rem 1.5rem;
+   border: 2px solid #1E9AF1;
+   border-radius: 14px;
+   background: #F3F9FF;
+}
+
+.vocab-topic {
+   margin: 2.5rem 0;
+   scroll-margin-top: 70px;
+}
+
+.vocab-topic-head {
+   display: flex;
+   align-items: center;
+   gap: 16px;
+   margin-bottom: 0.75rem;
+}
+
+.vocab-topic-head img {
+   border-radius: 14px;
+   width: 96px;
+   height: 96px;
+   object-fit: cover;
+}
+
+.book-article .vocab-topic-head h2 {
+   margin: 0;
+}
+
+.vocab-topic-head .copy-btn {
+   margin-left: auto;
+}
+
+.book-article .vocab-count {
+   color: #6b6b6b;
+   margin: 0;
+}
+
+.vocab-topic td:first-child {
+   font-weight: 600;
+   width: 50%;
+}
+
+.book-article .vocab-topic table {
+   font-size: 17px;
+}
+
+.book-article .vocab-topic .table td,
+.book-article .vocab-topic .table th {
+   padding-top: 0.6em;
+   padding-bottom: 0.6em;
+}
